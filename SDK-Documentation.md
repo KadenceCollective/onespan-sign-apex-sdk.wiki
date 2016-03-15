@@ -28,38 +28,38 @@ with the e-SignLive system.
 
 The SDK contains following classes:
 
-1.  ESignLiveExamples: This class has the examples to perform different
+1.  **ESignLiveExamples**: This class has the examples to perform different
     operations like creating a package, downloading the signer
     attachments etc.
 
-2.  ESignLiveSDK: This is the class with which the users
+2.  **ESignLiveSDK**: This is the class with which the users
     interact directly. It has different methods which take input
     parameters and call the appropriate API helper methods to do the
     callouts to e-SignLive system.
 
-3.  ESignLiveRESTAPIHelper: Helper class to handle the callouts to the
+3.  **ESignLiveRESTAPIHelper**: Helper class to handle the callouts to the
     e-SignLive system and parse the response received. This class has
     the generic methods to do the basic CRUD operations on different
     objects like the Package, Document, Attachment etc.
 
-4.  ESignLiveValidate: This class is used for validating the input data.
+4.  **ESignLiveValidate**: This class is used for validating the input data.
     It has validation methods for all data types used in the SDK. All
     these methods are overloaded. The validation is done at the
     ESignLiveSDK class level.
 
-5.  ESignLiveDocumentUtilities: ESignLiveSDK class makes use of the
+5.  **ESignLiveDocumentUtilities**: ESignLiveSDK class makes use of the
     methods in this utilities class. The methods in this class are
     mainly used to encode the document content, so that the encoded
     content can passed to the API helper class for doing the callouts.
 
-6.  ESignLiveJSONHelper: Another utility class to convert the inbound
+6.  **ESignLiveJSONHelper**: Another utility class to convert the inbound
     and prepare the outbound messages. This conversion is needed for the
     outbound messages as we would need to only pass non-null content
     to eSignLive. And we would need to process and convert the response
     from eSignLive, as there are few Apex level restrictions on the
     usage of few reserved keywords in the code.
 
-7.  ESignLiveAPIObjects: This class holds all the objects used for
+7.  **ESignLiveAPIObjects**: This class holds all the objects used for
     serializing and de-serializing the messages used for interacting
     with the eSignLive REST API. Each object has an empty constructor
     and a constructor with full set of field attributes. This class also
