@@ -298,9 +298,9 @@ We can create the package using one of the two methods listed below:
     Get the existing signer information using this method. This method
     takes the following parameters:
 
--   Id of the Package in which the Role/Signer exists
+	-   Id of the Package in which the Role/Signer exists
 
--   Id of the Role
+	-   Id of the Role
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/GetRole.png)
 
@@ -309,11 +309,11 @@ We can create the package using one of the two methods listed below:
     Update the existing Role information. This method takes the
     following parameters:
 
--   Id of the Package in which the Role/Signer exists
+	-   Id of the Package in which the Role/Signer exists
 
--   Id of the Role to be updated
+	-   Id of the Role to be updated
 
--   The role object with the Role information to be updated
+	-   The role object with the Role information to be updated
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/UpdateRole.jpg)
 
@@ -322,9 +322,9 @@ We can create the package using one of the two methods listed below:
     This method deletes the role specified. It takes the following
     parameters:
 
--   Id of the Package in which the Role/Signer exists
+	-   Id of the Package in which the Role/Signer exists
 
--   Id of the Role to be deleted.
+	-   Id of the Role to be deleted.
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/DeleteRole.png)
 
@@ -340,16 +340,16 @@ We can create the package using one of the two methods listed below:
     created with the default Email authentication scheme. If you need to
     change it, you can use this method by passing following parameters
 
--   Id of the Package in which the Signer exists.
+	-   Id of the Package in which the Signer exists.
 
--   Id of the Role (please note that this the Role Id not the Signer Id.
-	Role contains the Signer information).
+	-   Id of the Role (please note that this the Role Id not the Signer Id.
+		Role contains the Signer information).
 
--   Authentication Scheme \[NONE, CHALLENGE, SMS\]
+	-   Authentication Scheme \[NONE, CHALLENGE, SMS\]
 
--   Challenges List. \[Each Challenge contains Question, Answer
-	and MaskInput\]. We need not require this if we choose the
-	Authentication Scheme as NONE.
+	-   Challenges List. \[Each Challenge contains Question, Answer
+		and MaskInput\]. We need not require this if we choose the
+		Authentication Scheme as NONE.
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/SafeSetAuth.png)
 
@@ -385,13 +385,13 @@ We can create the package using one of the two methods listed below:
 
 	It takes the following three parameters as input.
 
--   The id of the package in which we need the signing order.
+	-   The id of the package in which we need the signing order.
 
--   The id of the role for which we set the signing sequence number.
+	-   The id of the role for which we set the signing sequence number.
 
--   The index or the signing sequence number of the Signer. (Please note
-that it would set the signing sequence numbers for the other Signers
-too in the Package).
+	-   The index or the signing sequence number of the Signer. (Please note
+	that it would set the signing sequence numbers for the other Signers
+	too in the Package).
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/SetSigningOrder.jpg)
 
@@ -408,17 +408,17 @@ too in the Package).
 	Signer can delegate the signing authority to another person. We would
 	need the following input parameters to do the delegation.
 
--   Id of the Package
+	-   Id of the Package
 
--   Id of the Role for whom the delegation is about to happen.
+	-   Id of the Role for whom the delegation is about to happen.
 
--   First name of the new Signer
+	-   First name of the new Signer
 
--   Last name of the new Signer
+	-   Last name of the new Signer
 
--   Email of the new Signer
+	-   Email of the new Signer
 
--   Optional message to the new Signer
+	-   Optional message to the new Signer
 
     Please note that the delegation is only allowed if the current
     signer has the permission to change the signer and the package must
@@ -437,11 +437,11 @@ too in the Package).
     the document. The following are the input parameters which are
     needed in order to add the signature field on the document.
 
--   Id of the Package in which the Document exists.
+	-   Id of the Package in which the Document exists.
 
--   Id of the Document on which we need the signature place holder.
+	-   Id of the Document on which we need the signature place holder.
 
--   Approval object.
+	-   Approval object.
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/AddSignature.jpg)
 
@@ -458,11 +458,11 @@ too in the Package).
     specific document. This getApproval method takes the following
     parameters:
 
--   Id of the Package in which the Document exists.
+	-   Id of the Package in which the Document exists.
 
--   Id of the Document where the signature place holder exists.
+	-   Id of the Document where the signature place holder exists.
 
--   Id of the Signature place holder
+	-   Id of the Signature place holder
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/GetApproval.jpg)
 
@@ -471,13 +471,13 @@ too in the Package).
     Modify an existing approval using this updateApproval method. This
     method takes the following parameters:
 
--   Id of the Package in which the Document exists.
+	-   Id of the Package in which the Document exists.
 
--   Id of the Document where the signature place holder exists.
+	-   Id of the Document where the signature place holder exists.
 
--   Id of the Signature place holder
+	-   Id of the Signature place holder
 
--   The approval object with the new information
+	-   The approval object with the new information
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/UpdateApproval.jpg)
 
@@ -487,11 +487,11 @@ too in the Package).
     approval/signature place holder on the document. This method takes
     the following parameters:
 
--   Id of the Package in which the Document exists.
+	-   Id of the Package in which the Document exists.
 
--   Id of the Document where the signature place holder exists.
+	-   Id of the Document where the signature place holder exists.
 
--   Id of the Signature place holder
+	-   Id of the Signature place holder
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/DeleteApproval.png)
 
@@ -511,9 +511,9 @@ setup.
 	“e\_SignLive\_Connection\_Settings\_\_c” in the org and it has the
 	following fields in it:
 
--   Endpoint\_\_c
+	-   Endpoint\_\_c
 
--   API\_Key\_\_c
+	-   API\_Key\_\_c
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/CustomSettings_1.jpg)
 	
