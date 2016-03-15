@@ -173,7 +173,7 @@ We can create the package using one of the two methods listed below:
     only field which is required to create a package successfully is the
     “name” field.
 
-![](media/image3.png){width="6.5in" height="0.9923611111111111in"}
+![][https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/CreatePackageWithPackageObject.jpg]
 
 1.  *Create Package with Document Binaries:*
 
