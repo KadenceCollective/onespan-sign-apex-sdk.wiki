@@ -547,7 +547,3 @@ setup.
     Please use standard metadata migration tools like Change sets,
     Force.com ANT migration tool etc. to move the data to Production.
 
-**UML Diagram for the SDK**
----------------------------
-
-	The UML diagram can be found [here](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/UML.png)
