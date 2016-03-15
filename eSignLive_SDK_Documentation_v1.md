@@ -175,7 +175,7 @@ We can create the package using one of the two methods listed below:
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/CreatePackageWithPackageObject.jpg)
 
-2.  Create Package with Document Binaries:
+2.  **Create Package with Document Binaries**:
 
     The above createPackage method with just the Package object doesn’t
     include the actual documents. In order to add documents to a package
@@ -185,14 +185,14 @@ We can create the package using one of the two methods listed below:
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/CreatePackageWithDocumentBinaries.jpg)
 
-3.  Get Package:
+3.  **Get Package**:
 
     This method is used to get an already existing package
     in e-SignLive. It would take the package id as the input parameter.
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/GetPackage.jpg)
 
-4.  Update Package:
+4.  **Update Package**:
 
     This method updates an existing package. It takes the existing
     package id and a Package object with which the existing package
@@ -200,13 +200,13 @@ We can create the package using one of the two methods listed below:
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/UpdatePackage.jpg)
 
-5.  Delete Package:
+5.  **Delete Package**:
 
     This method deletes the package specified as the input parameter.
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/DeletePackage.jpg)
 
-6.  Get Audit Trail:
+6.  **Get Audit Trail**:
 
     If we need to get the “Evidence Summary” or the “Audit Trail” for a
     package we can use this method. It takes only one parameter which is
@@ -217,7 +217,7 @@ We can create the package using one of the two methods listed below:
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/GetAudit.jpg)
 
-7.  Get Signing Status:
+7.  **Get Signing Status**:
 
 	In order to enquire about the signing status for the package sent, we
 	can use this method to know the signing status on the package. The
@@ -226,7 +226,7 @@ We can create the package using one of the two methods listed below:
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/GetSigningStatus.jpg)
 
-8.  Set Package Status:
+8.  **Set Package Status**:
 
 	We can change the package status (for example from DRAFT to SENT etc)
 	using this method. We need to pass the package id and the Package
@@ -239,7 +239,7 @@ We can create the package using one of the two methods listed below:
 **Documents**
 -------------
 
-1.  Create Documents:
+1.  **Create Documents**:
 
 	Once a package is created without any documents, we can add the
 	documents at a later point of time. We can use this method to create
@@ -252,7 +252,7 @@ We can create the package using one of the two methods listed below:
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/CreateDocumentsForExistingPackage.jpg)
 
-2.  Download Document:
+2.  **Download Document**:
 
     Using this method, we can download the existing documents in
     a package. We would need to pass the id of the Package where the
@@ -261,7 +261,7 @@ We can create the package using one of the two methods listed below:
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/DownloadDocument.jpg)
 
-3.  Update Document: 
+3.  **Update Document**: 
 
     Update an existing document. This method takes Id of the Package
     where the document is present, Id of the Document to be updated, and
@@ -269,7 +269,7 @@ We can create the package using one of the two methods listed below:
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/UpdateDocument.jpg)
 
-4.  Delete Document: 
+4.  **Delete Document**: 
 
 	Use this method to delete an existing document. It takes Id of the
 	Package where the document is present, Id of the Document to be
@@ -280,7 +280,7 @@ We can create the package using one of the two methods listed below:
 **Roles/Signers**
 -----------------
 
-1.  Create Role:
+1.  **Create Role**:
 
     In order to create the signers, who do the signing on the documents,
     we would need to use this addRole method. The input parameters for
@@ -293,7 +293,7 @@ We can create the package using one of the two methods listed below:
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/AddRole.jpg)
 
-2.  Get Role:
+2.  **Get Role**:
 
     Get the existing signer information using this method. This method
     takes the following parameters:
@@ -304,7 +304,7 @@ We can create the package using one of the two methods listed below:
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/GetRole.png)
 
-3.  Update Role:
+3.  **Update Role**:
 
     Update the existing Role information. This method takes the
     following parameters:
@@ -317,7 +317,7 @@ We can create the package using one of the two methods listed below:
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/UpdateRole.jpg)
 
-4.  Delete Role:
+4.  **Delete Role**:
 
     This method deletes the role specified. It takes the following
     parameters:
@@ -328,7 +328,7 @@ We can create the package using one of the two methods listed below:
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/DeleteRole.png)
 
-5.  Set Role Authentication (SMS, Q&A or Email):
+5.  **Set Role Authentication (SMS, Q&A or Email)**:
 
     Use the safeSetAuth method to set the authentication required for
     the Signer in order to do the signing. There are three
@@ -353,7 +353,7 @@ We can create the package using one of the two methods listed below:
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/SafeSetAuth.png)
 
-6.  Set Attachment Requirements:
+6.  **Set Attachment Requirements**:
 
     If we need to have the Signer upload a document in order to complete
     the signing process, we can use this method to set the list of
@@ -364,7 +364,7 @@ We can create the package using one of the two methods listed below:
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/SetAttachmentRequirements.jpg)
 
-7.  Download all attachments for the Signer:
+7.  **Download all attachments for the Signer**:
 
     In order to view/download all of the attachments which were uploaded
     by a Signer, use this method. This method takes two parameters. One
@@ -376,7 +376,7 @@ We can create the package using one of the two methods listed below:
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/DownloadAllAttachments.jpg)
 
-8.  Set Signing Order for the Role:
+8.  **Set Signing Order for the Role**:
 
 	By default, all the signers in a Package can sign the documents in
 	Parallel. However, if we need to have the signers sign one after
@@ -395,14 +395,14 @@ We can create the package using one of the two methods listed below:
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/SetSigningOrder.jpg)
 
-9.  Get Signing URL for the Role:
+9.  **Get Signing URL for the Role**:
 
     The method getSigingUrl returns the signing URL for the Package Id
     and the Role specified.
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/Get.jpg)
 
-10.  Delegate the signing authority to other Signer:
+10.  **Delegate the signing authority to other Signer**:
 
 	If the Role is created with the ability to re-assign the Signer, the
 	Signer can delegate the signing authority to another person. We would
@@ -431,7 +431,7 @@ We can create the package using one of the two methods listed below:
 **Signatures/Approvals**
 ------------------------
 
-1.  Create Signature:
+1.  **Create Signature**:
 
     Use this method to create the signature place holders on
     the document. The following are the input parameters which are
@@ -452,7 +452,7 @@ We can create the package using one of the two methods listed below:
     the Examples class on how to use the text anchors when creating
     the package.*
 
-2.  Get Signature:
+2.  **Get Signature**:
 
     Get the existing signature place holders’ information on a
     specific document. This getApproval method takes the following
@@ -466,7 +466,7 @@ We can create the package using one of the two methods listed below:
 
     ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/GetApproval.jpg)
 
-3.  Update Signature:
+3.  **Update Signature**:
 
     Modify an existing approval using this updateApproval method. This
     method takes the following parameters:
@@ -481,7 +481,7 @@ We can create the package using one of the two methods listed below:
 
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/UpdateApproval.jpg)
 
-4.  Delete Signature: 
+4.  **Delete Signature**: 
 
     Use this method deleteApproval to delete an existing
     approval/signature place holder on the document. This method takes
@@ -502,7 +502,7 @@ We can create the package using one of the two methods listed below:
 The following would help in resolving the common issues with the SDK
 setup.
 
-1.  Custom Setting Issues:
+1.  **Custom Setting Issues**:
 
 	In order to make the callouts to the e-SignLive system, we would need
 	the e-SignLive endpoint and the API key.
@@ -534,7 +534,7 @@ setup.
 	
 	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/CustomSettings_4.jpg)
 
-1.  Remote Site Setting Issues:
+2.  **Remote Site Setting Issues**:
 
     In order to do the callouts from Salesforce, we would need to add
     the remote site endpoint (in this case the e-SignLive sandbox or
@@ -543,11 +543,11 @@ setup.
 
     Once you add the Remote Site, ensure that it is marked as “Active”.
 
-2.  This package can be installed to developer or test sandboxes only.
+3.  This package can be installed to developer or test sandboxes only.
     Please use standard metadata migration tools like Change sets,
     Force.com ANT migration tool etc. to move the data to Production.
 
 **UML Diagram for the SDK**
 ---------------------------
 
-	![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/UML.png)
+	The UML diagram can be found [here](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/UML.png)
