@@ -42,7 +42,7 @@ The SDK contains following classes:
     the generic methods to do the basic CRUD operations on different
     objects like the Package, Document, Attachment etc.
 
-4.  **ESignLiveValidate**: This class is used for validating the input data.
+4.  **ESignLiveValidation**: This class is used for validating the input data.
     It has validation methods for all data types used in the SDK. All
     these methods are overloaded. The validation is done at the
     ESignLiveSDK class level.
