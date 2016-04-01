@@ -424,7 +424,7 @@ We can create the package using one of the two methods listed below:
     signer has the permission to change the signer and the package must
     be sent to the signers before this is allowed.
 
-    ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/DeleteRole.png)
+    ![](https://github.com/KadenceCollective/esignlive-apex-sdk/blob/master/images/UpdateSigner.png)
 
 
 
